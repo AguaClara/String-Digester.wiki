@@ -23,6 +23,8 @@ A team in CEE 3530 researched [loopy yarn and demonstrated that it was superior 
 
 ## Flow distribution system
 
+Our top priority for the next phase of this research is to develop a method to operate a matrix of strings so that we can treat higher flow rates and thus make it easier to measure the performance.
+
 Distributing flow to a huge matrix of strings is a significant engineering challenge. The flow rate per string is approximately 10 uL/s. Thus we need 100,000 strings to treat 1 L/s. A town of 10,000 people would produce a flow of approximately 30 L/s and thus would need 3 million strings. Each of those strings needs to have 10 uL/s of flow delivered to it. 
 
 ### Potential methods to deliver 10 uL/s of wastewater to each string in an array of strings
@@ -36,7 +38,7 @@ Given that the residence time is a few hundred seconds it will be necessary to p
 1. capillary action wicking from an open trough of water
    * The amount of water wicked by each string will likely vary significantly as biofilms grow on the strings and change both their surface properties and pore structure
 
-We need to use large flow passages to prevent clogging. We need tiny flow rates per string. Achieving small flow rates with large orifices would require a very small head and that it is impossible to fabricate to that level of precision. We could use larger flow rates if we could pulse the flow (borrow the tipping bucket idea). Another idea we could borrow is the ability to have a jet of water hit an obstacle to create a film of water. This film
+We need to use large flow passages to prevent clogging. We need tiny flow rates per string. Achieving small flow rates with large orifices would require a very small head and that it is impossible to fabricate to that level of precision. We could use larger flow rates if we could pulse the flow (borrow the tipping bucket idea). Another idea we could borrow is the ability to have a jet of water hit an obstacle to create a film of water. This film could interact with rings of strings. The jet could pulse and the diameter of the mushroom jet would vary with the jet velocity. A small container with a required cross sectional area vs height could be filled quickly with water and then the mushroom jet would gradually decrease in size as the container empties. This could dose a series of concentric rings of strings. 
 
 ![thin water film](http://www.saferain.com/images/stories/saferain/catalogo/en/fountain_nozzles/fountain-nozzle_mushroom-jet.jpg)
 
