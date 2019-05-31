@@ -25,6 +25,11 @@ A team in CEE 3530 researched [loopy yarn and demonstrated that it was superior 
 
 Distributing flow to a huge matrix of strings is a significant engineering challenge. The flow rate per string is approximately 10 uL/s. Thus we need 100,000 strings to treat 1 L/s. A town of 10,000 people would produce a flow of approximately 30 L/s and thus would need 3 million strings. Each of those strings needs to have 10 uL/s of flow delivered to it. 
 
+Potential methods to deliver 10 uL/s of flow to an array of strings
+1. Rotating arm with nozzles (similar to [center pivot irrigation systems](https://www.youtube.com/watch?v=ND4ZDNud5i4))
+   * what
+   * is this
+1. Orifices to deliver flow to each string
 
 
 
