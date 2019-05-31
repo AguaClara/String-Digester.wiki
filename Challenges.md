@@ -36,8 +36,8 @@ Given that the residence time is a few hundred seconds it will be necessary to p
 1. capillary action wicking from an open trough of water
    * The amount of water wicked by each string will likely vary significantly as biofilms grow on the strings and change both their surface properties and pore structure
 
-We need to use large flow passages to prevent clogging. We need tiny flow rates per string. Achieving small flow rates with large orifices would require a very small head and that it is impossible to fabricate to that level of precision. We could use larger flow rates if we could pulse the flow (borrow the tipping bucket idea). Another idea we could borrow is the ability to 
+We need to use large flow passages to prevent clogging. We need tiny flow rates per string. Achieving small flow rates with large orifices would require a very small head and that it is impossible to fabricate to that level of precision. We could use larger flow rates if we could pulse the flow (borrow the tipping bucket idea). Another idea we could borrow is the ability to have a jet of water hit an obstacle to create a film of water. This film
 
-
+![thin water film](http://www.saferain.com/images/stories/saferain/catalogo/en/fountain_nozzles/fountain-nozzle_mushroom-jet.jpg)
 
 
