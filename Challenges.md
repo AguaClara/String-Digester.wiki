@@ -1,0 +1,29 @@
+# Challenges for the Spring Digester Team
+
+Our goal is to develop a new wastewater treatment technology that is 
+* more compact than conventional systems (has a shorter residence time)
+* lower cost to build
+* uses less energy
+
+String digesters are expected to have a residence time of a few minutes rather than the hours of retention time that are required for activated sludge treatment systems. Activated sludge requires ([Energy for aeration from Table 3 in Total Energy Consumption for Municipal Wastewater Treatment, 1978](https://nepis.epa.gov/Exe/ZyNET.exe/9100SR0P.txt?ZyActionD=ZyDocument&Client=EPA&Index=1976%20Thru%201980&Docs=&Query=&Time=&EndTime=&SearchMethod=1&TocRestrict=n&Toc=&TocEntry=&QField=&QFieldYear=&QFieldMonth=&QFieldDay=&UseQField=&IntQFieldOp=0&ExtQFieldOp=0&XmlQuery=&File=D%3A%5CZYFILES%5CINDEX%20DATA%5C76THRU80%5CTXT%5C00000018%5C9100SR0P.txt&User=ANONYMOUS&Password=anonymous&SortMethod=h%7C-&MaximumDocuments=1&FuzzyDegree=0&ImageQuality=r75g8/r75g8/x150y150g16/i425&Display=hpfr&DefSeekPage=x&SearchBack=ZyActionL&Back=ZyActionS&BackDesc=Results%20page&MaximumPages=1&ZyEntry=2#)) 404 kW*hr/Mgal of electricity to power the blowers for aeration. This energy requirement is equivalent to lifting the wastewater 40 meters. In contrast the string digester will not need any blowers for oxygen and the height of the string digester will likely be similar to the depth of activated sludge tanks. Thus the energy required for pumping the wastewater will be similar for activated sludge and string digesters. 
+
+## Background
+
+A team in CEE 3530 researched [loopy yarn and demonstrated that it was superior to a smooth string](https://github.com/monroews/CEE3530/blob/master/Projects/2019/1Project.pdf). These results make it clear that the goal of the string is to hold as much water as possible so that there is greater surface area of water for diffusion of oxygen. They also demonstrated that it was relatively easy to transfer 200 mg/L of oxygen into the water droplets on the string. Enough oxygen diffused into the water in a 2 m length of string to overcome a 200 mg/L chemical oxygen demand while the water was flowing at 7 uL/s. 
+
+# Technology development steps
+
+1. Identify a string that has a high capacity to hold water to maximize the water surface area for oxygen diffusion (done)
+1. Verify that a string digester would be significantly more compact than a trickling filter (We have some preliminary calculations. We may need to treat wastewater before assessing this.)
+1. Develop a method to distribute wastewater to an array of strings so that the flow rate can be high enough to facilitate dissolved oxygen measurements.
+1. Design a sensor chamber for a dissolved oxygen probe that minimizes the required sample flow rate.
+1. Build a string digester array including the flow distribution system and test it for ability to [aerate water using the methods developed by the team in CEE 3530]https://github.com/monroews/CEE3530/blob/master/Projects/2019/1Project.pdf)
+1. deploy a string digester at the Ithaca Wastewater Treatment Facility 
+1. pilot a string digester in Honduras
+
+## Flow distribution system
+
+Distributing flow 
+
+
+
