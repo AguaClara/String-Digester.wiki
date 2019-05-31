@@ -23,7 +23,9 @@ A team in CEE 3530 researched [loopy yarn and demonstrated that it was superior 
 
 ## Flow distribution system
 
-Distributing flow 
+Distributing flow to a huge matrix of strings is a significant engineering challenge. The flow rate per string is approximately 10 uL/s. Thus we need 100,000 strings to treat 1 L/s. A town of 10,000 people would produce a flow of approximately 30 L/s and thus would need 3 million strings. Each of those strings needs to have 10 uL/s of flow delivered to it. 
+
+
 
 
 
